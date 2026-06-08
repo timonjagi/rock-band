@@ -1,5 +1,5 @@
 {
-  "name": "panic-panini-template",
+  "name": "jublak-gogn1",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -20,5 +20,8 @@
     "react-dom": "^19.2.1",
     "tailwindcss": "^4.1.13",
     "yet-another-react-lightbox": "^3.14.0"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.5"
   }
 }

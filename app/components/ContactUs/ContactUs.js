@@ -42,11 +42,9 @@ export default function ContactUs() {
 							And get us a drink in case you around. <br></br>Email us at{" "}
 							<a
 								className="text-yellow-btn-primary underline underline-offset-4 hover:text-yellow-600"
-								href="https://www.paninopanini.co.uk/"
-								target="_blank"
-								rel="noreferrer">
+								href="mailto:hello@jublak.co.ke">
 								{" "}
-								hello@panicpanini.com{" "}
+								hello@jublak.co.ke{" "}
 							</a>{" "}
 							or fill the form below.
 						</p>
